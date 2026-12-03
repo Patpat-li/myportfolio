@@ -63,7 +63,7 @@ export default function Hero() {
 
           <motion.h1
             variants={{ hidden: { opacity: 0, y: 20 }, show: { opacity: 1, y: 0 } }}
-            className="mt-4 text-4xl font-bold sm:text-5xl lg:text-6xl"
+            className="mt-4 max-w-3xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl"
           >
             Building Digital Experiences Through Code and Creativity.
           </motion.h1>

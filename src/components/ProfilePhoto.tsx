@@ -17,7 +17,7 @@ export default function ProfilePhoto({ className = '' }: ProfilePhotoProps) {
   return (
     <div
       role="img"
-      aria-label={`${profile.name} (add src/assets/images/profile.jpg to show your photo)`}
+      aria-label={`${profile.name} profile photo`}
       className={`flex h-full w-full items-center justify-center bg-surface font-heading text-6xl font-bold ${className}`}
     >
       <span className="gradient-text">{profile.initials}</span>

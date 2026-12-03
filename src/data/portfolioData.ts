@@ -22,14 +22,9 @@ export interface JourneyStep {
   description: string
 }
 
-// Optional profile photo: save it as src/assets/images/profile.jpg
-// (.jpeg, .png and .webp also work). Without it, initials are shown instead.
-const photos = import.meta.glob('../assets/images/profile.{jpg,jpeg,png,webp}', {
-  eager: true,
-  import: 'default',
-}) as Record<string, string>
+import profileImage from '../assets/images/MyProfPic.png'
 
-export const profileImage: string | undefined = Object.values(photos)[0]
+export { profileImage }
 
 export const profile = {
   name: 'Cheron Patrick Lisondra',

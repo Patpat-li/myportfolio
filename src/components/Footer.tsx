@@ -25,9 +25,25 @@ export default function Footer() {
           </a>
         </div>
       </div>
-      <p className="border-t border-white/5 py-5 text-center text-sm text-muted">
-        &copy; {new Date().getFullYear()} {profile.name}. All rights reserved.
-      </p>
+      <div className="flex flex-col items-center justify-between gap-4 border-t border-white/5 px-5 pr-20 py-5 text-center text-sm text-muted sm:flex-row sm:pr-24 sm:text-left">
+        <p>&copy; {new Date().getFullYear()} {profile.name}. All rights reserved.</p>
+        <a
+          href="https://visitor-badge.laobi.icu"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/4 px-3 py-2 transition-colors hover:border-accent/40 hover:text-white"
+          aria-label="Portfolio visitor count, provided by Visitor Badge"
+        >
+          <span>Portfolio visits</span>
+          <img
+            src="https://visitor-badge.laobi.icu/badge?page_id=patpat-li.myportfolio"
+            alt="Total portfolio visits"
+            className="h-5"
+            loading="lazy"
+            referrerPolicy="no-referrer"
+          />
+        </a>
+      </div>
     </footer>
   )
 }
