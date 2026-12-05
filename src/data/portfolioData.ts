@@ -22,7 +22,7 @@ export interface JourneyStep {
   description: string
 }
 
-import profileImage from '../assets/images/MyProfPic.png'
+import profileImage from '../assets/images/MyProfPic.webp'
 
 export { profileImage }
 

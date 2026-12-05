@@ -21,13 +21,12 @@ export default function Skills() {
       <SectionHeading title="My Technical Skills" subtitle="Languages, tools, and practices I use to build and ship applications." />
 
       <Reveal>
-        <div className="mb-10 flex flex-wrap gap-2" role="tablist" aria-label="Skill categories">
+        <div className="mb-10 flex flex-wrap gap-2" role="group" aria-label="Filter skills by category">
           {tabs.map((tab) => (
             <button
               key={tab.id}
               type="button"
-              role="tab"
-              aria-selected={selected === tab.id}
+              aria-pressed={selected === tab.id}
               onClick={() => setSelected(tab.id)}
               className={`min-h-11 rounded-full border px-5 text-sm transition-colors ${
                 selected === tab.id

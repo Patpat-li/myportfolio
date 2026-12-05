@@ -4,11 +4,11 @@ import { SectionHeading } from './Reveal'
 
 export default function Journey() {
   return (
-    <section id="journey" className="mx-auto max-w-4xl px-5 py-24">
+    <section id="journey" className="mx-auto max-w-4xl overflow-x-clip px-5 py-24">
       <SectionHeading title="My Journey" subtitle="The steps that shape how I learn and build." />
 
       <ol className="relative">
-        <div className="absolute bottom-2 left-4 top-2 w-px bg-gradient-to-b from-accent via-violet to-transparent md:left-1/2" aria-hidden="true" />
+        <li className="absolute bottom-2 left-4 top-2 w-px list-none bg-gradient-to-b from-accent via-violet to-transparent md:left-1/2" aria-hidden="true" />
         {journey.map((step, i) => {
           const left = i % 2 === 0
           return (

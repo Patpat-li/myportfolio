@@ -29,7 +29,7 @@ interface SectionHeadingProps {
 export function SectionHeading({ title, subtitle }: SectionHeadingProps) {
   return (
     <Reveal className="mb-12 max-w-2xl">
-      <h2 className="text-3xl font-bold sm:text-4xl md:text-5xl">{title}</h2>
+      <h2 className="section-title text-3xl font-bold sm:text-4xl md:text-5xl">{title}</h2>
       <div className="mt-4 h-1 w-14 rounded-full bg-gradient-to-r from-accent to-violet" />
       {subtitle && <p className="mt-5 text-muted">{subtitle}</p>}
     </Reveal>
