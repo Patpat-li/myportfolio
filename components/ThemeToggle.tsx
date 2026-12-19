@@ -11,7 +11,7 @@ export default function ThemeToggle() {
     <button
       onClick={toggle}
       aria-label="Switch light or dark theme"
-      className="h-9 w-9 rounded-lg border border-line text-base leading-none text-ink transition-colors hover:border-muted"
+      className="h-11 w-11 rounded-lg border border-line text-base leading-none text-ink transition-colors hover:border-muted sm:h-9 sm:w-9"
     >
       ◐
     </button>

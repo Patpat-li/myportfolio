@@ -90,7 +90,7 @@ export default function HeroTerminal() {
   }
 
   return (
-    <div className="overflow-hidden rounded-2xl border border-white/10 bg-code font-mono text-[12px] leading-relaxed text-[#E8EEE8] shadow-[0_24px_70px_rgba(15,28,21,0.25)] sm:text-[13px]">
+    <div className="min-w-0 overflow-hidden rounded-2xl border border-white/10 bg-code font-mono text-[12px] leading-relaxed text-[#E8EEE8] shadow-[0_24px_70px_rgba(15,28,21,0.25)] sm:text-[13px]">
       <div className="flex items-center gap-2 border-b border-white/10 px-4 py-3">
         <span aria-hidden className="h-2.5 w-2.5 rounded-full bg-[#F08A65]" />
         <span aria-hidden className="h-2.5 w-2.5 rounded-full bg-[#E3C06A]" />
@@ -128,6 +128,7 @@ export default function HeroTerminal() {
             autoComplete="off"
             spellCheck={false}
             value={input}
+            className="min-h-11 min-w-0 flex-1 bg-transparent text-[#F4F7F1] outline-none placeholder:text-[#77867A] focus-visible:ring-0"
             onChange={(event) => {
               if (typingTimer.current !== null) window.clearInterval(typingTimer.current);
               typingTimer.current = null;
@@ -136,7 +137,6 @@ export default function HeroTerminal() {
             }}
             onKeyDown={completeCommand}
             placeholder="type a command"
-            className="min-w-0 flex-1 bg-transparent text-[#F4F7F1] outline-none placeholder:text-[#77867A] focus-visible:ring-0"
           />
           {isTyping && <span aria-hidden className="h-4 w-1.5 animate-blink bg-[#F0A27E] motion-reduce:animate-none" />}
           <button type="submit" className="sr-only">Run command</button>
@@ -150,7 +150,7 @@ export default function HeroTerminal() {
             key={command}
             type="button"
             onClick={() => runCommand(command)}
-            className="rounded-md border border-white/10 px-2 py-1 text-[11px] text-[#D4E1D5] transition-colors hover:border-[#F0A27E]/60 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F0A27E]"
+            className="terminal-command-chip rounded-md border border-white/10 px-2 py-1 text-[11px] text-[#D4E1D5] transition-colors hover:border-[#F0A27E]/60 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F0A27E]"
           >
             {command}
           </button>

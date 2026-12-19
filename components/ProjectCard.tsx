@@ -18,16 +18,16 @@ export default function ProjectCard({ project }: { project: Project }) {
         <span className="absolute bottom-3 right-4 font-mono text-xs text-white/45">project / preview</span>
       </div>
       <div className="flex flex-1 flex-col gap-3 px-5 pb-5 pt-5">
-        <div className="flex items-start justify-between gap-2">
-          <h3 className="text-lg font-semibold tracking-tight">{project.title}</h3>
+        <div className="flex min-w-0 items-start justify-between gap-2">
+          <h3 className="min-w-0 break-words text-lg font-semibold tracking-tight">{project.title}</h3>
           {!project.demo && (
             <span className="shrink-0 rounded-full border border-accent/30 bg-accent/10 px-2.5 py-1 font-mono text-[10px] font-medium uppercase tracking-wide text-accent">
               In progress
             </span>
           )}
         </div>
-        <p className="text-[15.5px] leading-relaxed text-muted">{project.description}</p>
-        <div className="flex gap-5 text-[15px] font-medium text-accent">
+        <p className="break-words text-[15.5px] leading-relaxed text-muted">{project.description}</p>
+        <div className="project-card-links flex flex-wrap gap-x-5 gap-y-1 text-[15px] font-medium text-accent">
           {project.demo && <a href={project.demo} target="_blank" rel="noreferrer" className="hover:underline">Live demo</a>}
           <a href={project.repo} target="_blank" rel="noreferrer" className="hover:underline">GitHub</a>
         </div>
